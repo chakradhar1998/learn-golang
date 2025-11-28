@@ -20,6 +20,7 @@ func BenchmarkRepeat(b *testing.B) {
 	}
 }
 
+// make sure the output format is Output colon  something else the example wont showup when running test as well as in the documentation
 func ExampleRepeat() {
 	repeated := Repeat("c", 10)
 	fmt.Println(repeated)
