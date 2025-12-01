@@ -1,9 +1,22 @@
 package main
 
-func sum(numbers []int) int {
-	add := 0
+func Sum(numbers []int) int {
+	sum := 0
 	for _, number := range numbers {
-		add += number
+		sum += number
 	}
-	return add
+	return sum
+}
+
+func SumAllTails(numberstosum ...[]int) []int {
+	var sums []int
+	for _, numbers := range numberstosum {
+		if len(numbers) == 0 {
+			sums = append(sums, 0)
+		} else {
+			tail := numbers[1:]
+			sums = append(sums, Sum(tail))
+		}
+	}
+	return sums
 }
